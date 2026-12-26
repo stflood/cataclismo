@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Cataclismo avatar">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171a24"/>
+      <stop offset="100%" stop-color="#0b0d12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ea0ff"/>
+      <stop offset="100%" stop-color="#9b7cff"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="108" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+
+  <circle cx="390" cy="120" r="120" fill="#7c8cff" fill-opacity="0.10"/>
+  <circle cx="110" cy="420" r="140" fill="#9b7cff" fill-opacity="0.10"/>
+
+  <g filter="url(#glow)">
+    <path d="M338 170
+             C318 142 286 126 250 126
+             C184 126 132 180 132 252
+             C132 324 184 378 250 378
+             C286 378 318 362 338 334"
+          fill="none" stroke="url(#accent)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M332 176 L360 150" fill="none" stroke="#aeb8ff" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+    <path d="M332 328 L360 354" fill="none" stroke="#b59cff" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  </g>
+
+  <circle cx="250" cy="252" r="150" fill="none" stroke="rgba(124,140,255,0.18)" stroke-width="2"/>
+</svg>
